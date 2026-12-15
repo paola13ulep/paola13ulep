@@ -1,14 +1,4 @@
-<kbd><img src="https://komarev.com/ghpvc/?username=paola13ulep&style=flat-square&color=30363d&label=" alt="Profile views"></kbd>
-
-  # Hi there!
-
-```text id="1r9p5v"
-> Currently working as a System Engineer, focusing on servers, storage, and IT infrastructure.
-
-> Building projects, experimenting with technology, and continuously learning.
-
-> Writing about technical notes, engineering insights, documentation, and personal reflections.
-```
+# Hi there!
 
 <a href="https://www.linkedin.com/in/paola13ulep"><kbd>LinkedIn</kbd></a>
 <a href="https://christinepaolaulep.vercel.app/index.html"><kbd>Portfolio</kbd></a>
